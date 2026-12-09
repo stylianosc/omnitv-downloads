@@ -1,0 +1,14 @@
+{
+  "version": "1.0.1",
+  "published": "2026-12-09",
+  "notes": [
+    "Update button and automatic updates",
+    "Downloads are saved as files in a folder you choose; the Downloads page groups shows and opens a screen per series",
+    "Search is a plain menu entry on desktop"
+  ],
+  "mac": {
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.0.1-arm64-mac.zip",
+    "sha256": "cb5f080f40da0e0f4afc442e7c7da38940744bcbb78745b26b70d29bf7921295",
+    "size": 125781085
+  }
+}
