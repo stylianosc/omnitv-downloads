@@ -1,14 +1,13 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "published": "2026-12-09",
   "notes": [
-    "Full screen on a notched Mac no longer shows a black strip at the top",
-    "Left menu header stays fixed while scrolling; less space under the profile button",
-    "Faster switching between sections; favourites and progress follow exact names across playlist changes"
+    "Followed teams and leagues now sync between devices one by one",
+    "Subtitles downloaded for a title come back when you continue it"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.0.2-arm64-mac.zip",
-    "sha256": "9fa8b17fb564a5404072a9072074b424f2e0d18d7b06a41ec8d7b16ec24048c0",
-    "size": 125782459
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.0.3-arm64-mac.zip",
+    "sha256": "2042ba075dc3f66f4c0a169c318ba99200b7beffe9e23b3eae1d70df85053ccb",
+    "size": 125783272
   }
 }
