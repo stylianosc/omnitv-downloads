@@ -1,12 +1,14 @@
 {
-  "version": "1.0.5",
+  "version": "1.0.6",
   "published": "2026-12-10",
   "notes": [
-    "If the movies and series of a playlist fail to download, the app now tries again on its own (at start, when it returns to the front and while open) instead of staying empty until you re-sync"
+    "Live Sports on Home now updates by itself while it is open and when you return to the app",
+    "Live Sports offers the right channel: it waits for the TV guide and prefers channels from your own region",
+    "TV: Back from a match's channel opens the channel list first, then the match page"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.0.5-arm64-mac.zip",
-    "sha256": "7be3d65c2ed4eac6e9f4a8f9c724223e3f444ce92449bf7101e2995c113cf80d",
-    "size": 125783710
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.0.6-arm64-mac.zip",
+    "sha256": "ee54a52d460b6ed77d958f9813463c648a107386b98e2e93b45ae86936853b18",
+    "size": 125784348
   }
 }
