@@ -1,13 +1,15 @@
 {
-  "version": "1.0.3",
-  "published": "2026-12-09",
+  "version": "1.0.4",
+  "published": "2026-12-10",
   "notes": [
-    "Followed teams and leagues now sync between devices one by one",
-    "Subtitles downloaded for a title come back when you continue it"
+    "Followed teams and competitions sync one by one between devices",
+    "Subtitles downloaded from OpenSubtitles are remembered and come back when a title is continued",
+    "The audio and subtitle languages chosen for a movie or show are kept even after its Continue Watching entry is gone",
+    "When a provider refuses a stream, the app now says so after three tries instead of retrying for over a minute"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.0.3-arm64-mac.zip",
-    "sha256": "2042ba075dc3f66f4c0a169c318ba99200b7beffe9e23b3eae1d70df85053ccb",
-    "size": 125783272
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.0.4-arm64-mac.zip",
+    "sha256": "83ede0bffa9a6ff96aa9a40cd233940c6e9388bf0735c2941dd9603e58ec3625",
+    "size": 125783624
   }
 }
