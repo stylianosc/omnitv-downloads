@@ -1,14 +1,13 @@
 {
-  "version": "1.0.6",
-  "published": "2026-12-10",
+  "version": "1.0.7",
+  "published": "2026-12-12",
   "notes": [
-    "Live Sports on Home now updates by itself while it is open and when you return to the app",
-    "Live Sports offers the right channel: it waits for the TV guide and prefers channels from your own region",
-    "TV: Back from a match's channel opens the channel list first, then the match page"
+    "Mac: the native player is no longer switched off after the app is merely killed or force-quit; only a real crash, confirmed by the system's crash report, does that",
+    "Mac: asking the app to end from outside now quits it normally"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.0.6-arm64-mac.zip",
-    "sha256": "ee54a52d460b6ed77d958f9813463c648a107386b98e2e93b45ae86936853b18",
-    "size": 125784348
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.0.7-arm64-mac.zip",
+    "sha256": "82e02d687fc0da4ee6899cd7edd5298274b94e5b7da66537c477edcf2b32205d",
+    "size": 125787016
   }
 }
