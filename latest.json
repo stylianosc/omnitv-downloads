@@ -1,14 +1,16 @@
 {
-  "version": "1.0.14",
+  "version": "1.0.15",
   "published": "2026-12-13",
   "notes": [
-    "Live Sports scores refresh every minute while a match is on, and an open match screen follows them",
-    "Team logos keep retrying instead of staying as initials after a failed load"
+    "The category list opens scrolled to the category you are watching",
+    "Series and Movies open on their categories first, even while something is playing",
+    "New categories added by a playlist refresh stay hidden when that setting is off",
+    "Removed the Watch full screen button from the category list"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.0.14-arm64-mac.zip",
-    "sha256": "c4eb1a58328eda5f361df96c7cb818472e4396a87c99e983270697f6d3ae6e63",
-    "size": 125795428
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.0.15-arm64-mac.zip",
+    "sha256": "2b275b54d5d05823f04113bd6dc9ea18a17483125bc7ad00d4c5e26f23c7fce4",
+    "size": 125795440
   },
   "android": {
     "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV.apk"
