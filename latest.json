@@ -1,14 +1,15 @@
 {
-  "version": "1.0.12",
+  "version": "1.0.13",
   "published": "2026-12-13",
   "notes": [
-    "Android TVs and boxes that do not declare themselves as a TV are now recognised, so they get the TV layout, remote navigation and no keyboard popping up",
-    "Live Sports and Suggested fixes from 1.0.11 carry over"
+    "Favourites, Recently watched and All Channels now scroll with the category list",
+    "The fill-the-window button in the player is a wide rectangle, so it is not mistaken for full screen",
+    "When the provider refuses a stream (for example a VPN it blocks) the player says so"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.0.12-arm64-mac.zip",
-    "sha256": "48cf1cc2b8bcd241238ab466fce37584c21d4074d2dfddc6aa49a44086146121",
-    "size": 125795323
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.0.13-arm64-mac.zip",
+    "sha256": "8601017aab55fc03777d9e9d8fe314b5b5b87b55edb4345f126533f0589b74a5",
+    "size": 125795199
   },
   "android": {
     "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV.apk"
