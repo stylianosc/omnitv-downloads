@@ -1,15 +1,16 @@
 {
-  "version": "1.0.8",
+  "version": "1.0.9",
   "published": "2026-12-13",
   "notes": [
-    "Phone: categories open as tiles first (Live TV, Movies, Series, TV Guide); More is its own screen; Favourites entry above Recently watched",
-    "TV: the category column is narrower so four posters fit per row; Left on a row goes to its first card; settings search keeps the keyboard closed until OK; one scroll per press",
-    "Next episode keeps your place until you really watch it; playlist expiry date; Other sources match exact titles; Live Sports falls back to TheSportsDB; account sync is included in the Android build"
+    "TV: the update prompt is a dialog in the middle of the screen the remote can use",
+    "TV: Movies and Series show a category as soon as the remote rests on it",
+    "TV: Live TV shows what is on now and next in the category under the remote",
+    "Mac: Live Sports on Home keeps View all at the top right and scrolls sideways; new launch option Where I left off"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.0.8-arm64-mac.zip",
-    "sha256": "43cc1a552b72e41e696dd30b1587a8a476a67e968793a21fa04c618d91b0433e",
-    "size": 125791606
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.0.9-arm64-mac.zip",
+    "sha256": "906a1bcaaadb6e5414028b53c1906c397843d03a6693bd612741ec1eb40dad2f",
+    "size": 125793154
   },
   "android": {
     "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV.apk"
