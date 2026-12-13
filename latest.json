@@ -1,13 +1,17 @@
 {
-  "version": "1.0.7",
-  "published": "2026-12-12",
+  "version": "1.0.8",
+  "published": "2026-12-13",
   "notes": [
-    "Mac: the native player is no longer switched off after the app is merely killed or force-quit; only a real crash, confirmed by the system's crash report, does that",
-    "Mac: asking the app to end from outside now quits it normally"
+    "Phone: categories open as tiles first (Live TV, Movies, Series, TV Guide); More is its own screen; Favourites entry above Recently watched",
+    "TV: the category column is narrower so four posters fit per row; Left on a row goes to its first card; settings search keeps the keyboard closed until OK; one scroll per press",
+    "Next episode keeps your place until you really watch it; playlist expiry date; Other sources match exact titles; Live Sports falls back to TheSportsDB; account sync is included in the Android build"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.0.7-arm64-mac.zip",
-    "sha256": "82e02d687fc0da4ee6899cd7edd5298274b94e5b7da66537c477edcf2b32205d",
-    "size": 125787016
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.0.8-arm64-mac.zip",
+    "sha256": "43cc1a552b72e41e696dd30b1587a8a476a67e968793a21fa04c618d91b0433e",
+    "size": 125791606
+  },
+  "android": {
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV.apk"
   }
 }
