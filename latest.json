@@ -1,16 +1,17 @@
 {
-  "version": "1.0.10",
+  "version": "1.0.11",
   "published": "2026-12-13",
   "notes": [
-    "TV: the app now asks the system whether it runs on a television, so the TV layout, full-screen playback and remote navigation apply on every TV",
-    "TV: hold OK on a category to hide or move it; empty Favourites and Recently watched can be reached",
-    "TV: Movies and Series show a banner with the title, year, rating and story while the remote is on a poster",
-    "Home: Live Sports cards a little wider; TV shows three cards and a narrow View all tile"
+    "Live Sports: matches with no channel in your playlist are no longer listed",
+    "Live Sports: Men's / Women's choice on the filter page",
+    "Live Sports: Greek Basket League and more European basketball",
+    "TV: Live Sports cards keep a sensible size on large screens, and its View all card matches the other rows",
+    "Suggested: a title that is in the library twice is shown once"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.0.10-arm64-mac.zip",
-    "sha256": "4b610e4020ff42d59e4104d6e884ede721d42cdefcfb13f79de7bb0389fbd06a",
-    "size": 125794880
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.0.11-arm64-mac.zip",
+    "sha256": "e9751f18a58119a8e0b46d33a1352cb578edcfa643cb25af6f08a7c4ad00fc53",
+    "size": 125795305
   },
   "android": {
     "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV.apk"
