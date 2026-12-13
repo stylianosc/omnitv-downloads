@@ -1,15 +1,14 @@
 {
-  "version": "1.0.13",
+  "version": "1.0.14",
   "published": "2026-12-13",
   "notes": [
-    "Favourites, Recently watched and All Channels now scroll with the category list",
-    "The fill-the-window button in the player is a wide rectangle, so it is not mistaken for full screen",
-    "When the provider refuses a stream (for example a VPN it blocks) the player says so"
+    "Live Sports scores refresh every minute while a match is on, and an open match screen follows them",
+    "Team logos keep retrying instead of staying as initials after a failed load"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.0.13-arm64-mac.zip",
-    "sha256": "8601017aab55fc03777d9e9d8fe314b5b5b87b55edb4345f126533f0589b74a5",
-    "size": 125795199
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.0.14-arm64-mac.zip",
+    "sha256": "c4eb1a58328eda5f361df96c7cb818472e4396a87c99e983270697f6d3ae6e63",
+    "size": 125795428
   },
   "android": {
     "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV.apk"
