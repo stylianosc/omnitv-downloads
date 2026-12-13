@@ -1,16 +1,15 @@
 {
-  "version": "1.0.15",
+  "version": "1.0.16",
   "published": "2026-12-13",
   "notes": [
-    "The category list opens scrolled to the category you are watching",
-    "Series and Movies open on their categories first, even while something is playing",
-    "New categories added by a playlist refresh stay hidden when that setting is off",
-    "Removed the Watch full screen button from the category list"
+    "The Fire TV no longer freezes for seconds now and then: hidden channels stopped flooding the account sync",
+    "Moving through categories on a TV is smoother, and Home stays quiet while you are in another section",
+    "View all only shows when there is more than fits on the row"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.0.15-arm64-mac.zip",
-    "sha256": "2b275b54d5d05823f04113bd6dc9ea18a17483125bc7ad00d4c5e26f23c7fce4",
-    "size": 125795440
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.0.16-arm64-mac.zip",
+    "sha256": "051bbb4e4f2b20fc5425a1e246412d20bf4bf30b5e96c819a7248ddf7358cf13",
+    "size": 125796043
   },
   "android": {
     "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV.apk"
