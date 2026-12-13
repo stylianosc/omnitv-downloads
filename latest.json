@@ -1,16 +1,16 @@
 {
-  "version": "1.0.9",
+  "version": "1.0.10",
   "published": "2026-12-13",
   "notes": [
-    "TV: the update prompt is a dialog in the middle of the screen the remote can use",
-    "TV: Movies and Series show a category as soon as the remote rests on it",
-    "TV: Live TV shows what is on now and next in the category under the remote",
-    "Mac: Live Sports on Home keeps View all at the top right and scrolls sideways; new launch option Where I left off"
+    "TV: the app now asks the system whether it runs on a television, so the TV layout, full-screen playback and remote navigation apply on every TV",
+    "TV: hold OK on a category to hide or move it; empty Favourites and Recently watched can be reached",
+    "TV: Movies and Series show a banner with the title, year, rating and story while the remote is on a poster",
+    "Home: Live Sports cards a little wider; TV shows three cards and a narrow View all tile"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.0.9-arm64-mac.zip",
-    "sha256": "906a1bcaaadb6e5414028b53c1906c397843d03a6693bd612741ec1eb40dad2f",
-    "size": 125793154
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.0.10-arm64-mac.zip",
+    "sha256": "4b610e4020ff42d59e4104d6e884ede721d42cdefcfb13f79de7bb0389fbd06a",
+    "size": 125794880
   },
   "android": {
     "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV.apk"
