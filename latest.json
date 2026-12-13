@@ -1,17 +1,14 @@
 {
-  "version": "1.0.11",
+  "version": "1.0.12",
   "published": "2026-12-13",
   "notes": [
-    "Live Sports: matches with no channel in your playlist are no longer listed",
-    "Live Sports: Men's / Women's choice on the filter page",
-    "Live Sports: Greek Basket League and more European basketball",
-    "TV: Live Sports cards keep a sensible size on large screens, and its View all card matches the other rows",
-    "Suggested: a title that is in the library twice is shown once"
+    "Android TVs and boxes that do not declare themselves as a TV are now recognised, so they get the TV layout, remote navigation and no keyboard popping up",
+    "Live Sports and Suggested fixes from 1.0.11 carry over"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.0.11-arm64-mac.zip",
-    "sha256": "e9751f18a58119a8e0b46d33a1352cb578edcfa643cb25af6f08a7c4ad00fc53",
-    "size": 125795305
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.0.12-arm64-mac.zip",
+    "sha256": "48cf1cc2b8bcd241238ab466fce37584c21d4074d2dfddc6aa49a44086146121",
+    "size": 125795323
   },
   "android": {
     "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV.apk"
