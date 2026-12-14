@@ -1,15 +1,15 @@
 {
-  "version": "1.0.16",
-  "published": "2026-12-13",
+  "version": "1.0.17",
+  "published": "2026-12-14",
   "notes": [
-    "The Fire TV no longer freezes for seconds now and then: hidden channels stopped flooding the account sync",
-    "Moving through categories on a TV is smoother, and Home stays quiet while you are in another section",
-    "View all only shows when there is more than fits on the row"
+    "Opening a film or show from Home or Search and pressing Back now returns you there",
+    "Series pages say when the provider is slow and offer Try again now",
+    "Settings: Back goes up one level; TV player confirms favourite changes; Search filters collapsed on TV"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.0.16-arm64-mac.zip",
-    "sha256": "051bbb4e4f2b20fc5425a1e246412d20bf4bf30b5e96c819a7248ddf7358cf13",
-    "size": 125796043
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.0.17-arm64-mac.zip",
+    "sha256": "d676d700b41e561b1924051d9f608299ef23f9933a67c7c2d6950637812a9bc7",
+    "size": 125796461
   },
   "android": {
     "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV.apk"
