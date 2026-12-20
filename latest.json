@@ -1,16 +1,17 @@
 {
-  "version": "1.1.1",
-  "published": "2026-12-18",
+  "version": "1.1.4",
+  "build": 1,
+  "published": "2026-12-20",
   "notes": [
-    "Much faster remote on Fire TV and other TV boxes: every screen answers a key press in about 20 ms",
-    "Privacy, terms, support and delete-account pages are read inside the app, no browser needed",
-    "TV: View all at the top right of every Home row, and the left menu matches the Mac's look",
-    "Live TV lists scroll lighter on TV boxes"
+    "On-demand library cuts Fire TV and Mac memory use by 60 to 85 percent",
+    "Faster startup, smoother TV menus, and updated playback controls",
+    "Added Library speed test and 60 fps audio/video sync test under Performance settings",
+    "Updater now checks build numbers within the same version"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.1.1-arm64-mac.zip",
-    "sha256": "e2d6a098f8499e394550db6c6c51cb3c74c9a7ada1c4c7c9b5e4311df51db807",
-    "size": 125842012
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.1.4-arm64-mac.zip",
+    "sha256": "b13d315c88040c0dad070dcb47b90bedfb50a1a3014148d7a2bd8551fae095c9",
+    "size": 125913673
   },
   "android": {
     "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV.apk"
