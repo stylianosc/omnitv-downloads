@@ -1,20 +1,21 @@
 {
-  "version": "1.1.8",
+  "version": "1.1.9",
   "build": 1,
   "published": "2026-12-21",
   "notes": [
-    "Every tile in All and Favourites shows its playlist category, so copies of the same title can be told apart",
-    "Genres are sorted and wrap over two lines; category names no longer use raised or lowered letters",
-    "Opened tiles show the genres above the category, with the heart at the top right"
+    "One tile everywhere: movies, series, Home, Suggested, Continue Watching and search results look and behave the same",
+    "A heart on every tile (top left), also on search results and Continue Watching; the cross and heart no longer widen the tile",
+    "Searching in Movies or Series keeps your icons or list view and your sort and filters, and shows the same wide tiles",
+    "One rating on the wide tile (no more different numbers); removing a title from Continue Watching keeps your viewing history"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.1.8-arm64-mac.zip",
-    "sha256": "efe16a9cde9d65fe06a4c740ebd98910ff8a6106c0efb4db65fe78081b690261",
-    "size": 125930362
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.1.9-arm64-mac.zip",
+    "sha256": "ab46090caeb4ce3099a7b4d93ee5495ad07fcd59932a120eb672558436cb0d5e",
+    "size": 125930874
   },
   "android": {
     "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV.apk",
-    "sha256": "3e7c9559dfa1837839eeb70b7b26b2aa47e2517a79b3d3de4da9512e8e4537c0",
-    "size": 3412613
+    "sha256": "7f01f61fad4d0c8d078db2b8a3413a6b86566a1cef8a5f849fcb70aa52089cc9",
+    "size": 3413285
   }
 }
