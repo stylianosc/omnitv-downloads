@@ -1,21 +1,21 @@
 {
-  "version": "1.1.9",
+  "version": "1.1.10",
   "build": 1,
   "published": "2026-12-21",
   "notes": [
-    "One tile everywhere: movies, series, Home, Suggested, Continue Watching and search results look and behave the same",
-    "A heart on every tile (top left), also on search results and Continue Watching; the cross and heart no longer widen the tile",
-    "Searching in Movies or Series keeps your icons or list view and your sort and filters, and shows the same wide tiles",
-    "One rating on the wide tile (no more different numbers); removing a title from Continue Watching keeps your viewing history"
+    "Phone: films and series use the same compact tiles everywhere",
+    "Android phone: an episode that played sound over a black screen now switches to a player that can show its picture",
+    "The title and text on a wide tile leave more of the picture in view",
+    "TV: the loading line under long lists is no longer cut off, and Home in the left bar closes the Suggested pages"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.1.9-arm64-mac.zip",
-    "sha256": "ab46090caeb4ce3099a7b4d93ee5495ad07fcd59932a120eb672558436cb0d5e",
-    "size": 125930874
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.1.10-arm64-mac.zip",
+    "sha256": "758aa758dc8d2933ca1bab4e35203de568e043f418a3865b24e0ffbe46d6d8d0",
+    "size": 125929471
   },
   "android": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV.apk",
-    "sha256": "7f01f61fad4d0c8d078db2b8a3413a6b86566a1cef8a5f849fcb70aa52089cc9",
-    "size": 3413285
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.1.10-build1.apk",
+    "sha256": "de4628ddc0101d2953ef4c5ec879dd7528c9fee88ba5c52c9d47ed3eb2ebcab6",
+    "size": 3411493
   }
 }
