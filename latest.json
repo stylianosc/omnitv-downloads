@@ -1,20 +1,20 @@
 {
-  "version": "1.1.7",
+  "version": "1.1.8",
   "build": 1,
   "published": "2026-12-21",
   "notes": [
-    "Graphic titles are cropped and fill the tile, with the same soft dark band as the wide tile",
-    "Movies and Series: poster-shaped tiles that keep their size and fit more columns on wider screens",
-    "Faster graphic titles, and the wide tile keeps the same title instead of swapping on hover"
+    "Every tile in All and Favourites shows its playlist category, so copies of the same title can be told apart",
+    "Genres are sorted and wrap over two lines; category names no longer use raised or lowered letters",
+    "Opened tiles show the genres above the category, with the heart at the top right"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.1.7-arm64-mac.zip",
-    "sha256": "3441d47f47b1718ad1cd1c62d9133a0ae0efb25824dcef94530c187a64192c9c",
-    "size": 125929817
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.1.8-arm64-mac.zip",
+    "sha256": "efe16a9cde9d65fe06a4c740ebd98910ff8a6106c0efb4db65fe78081b690261",
+    "size": 125930362
   },
   "android": {
     "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV.apk",
-    "sha256": "8cfff976726b2341a5357903b0bcc88f1f43625f6bad2d9aea3620fbae3868b2",
-    "size": 3412029
+    "sha256": "3e7c9559dfa1837839eeb70b7b26b2aa47e2517a79b3d3de4da9512e8e4537c0",
+    "size": 3412613
   }
 }
