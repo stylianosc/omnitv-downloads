@@ -1,20 +1,20 @@
 {
-  "version": "1.1.5",
-  "build": 4,
+  "version": "1.1.7",
+  "build": 1,
   "published": "2026-12-21",
   "notes": [
-    "TV: Back on Home leaves the app; with the menu open it closes the menu first",
-    "TV: Up from the wide tile moves the pointer to the row above instead of only scrolling",
-    "Tiles show the graphic title from the start (no swapping while you scroll), cleaned names, genres and time left"
+    "Graphic titles are cropped and fill the tile, with the same soft dark band as the wide tile",
+    "Movies and Series: poster-shaped tiles that keep their size and fit more columns on wider screens",
+    "Faster graphic titles, and the wide tile keeps the same title instead of swapping on hover"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.1.5-arm64-mac.zip",
-    "sha256": "2f29b8ec47d9615e5681a2bcfe2bd5c1ada1691e08d960b69902cd73f1a8354f",
-    "size": 125928331
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.1.7-arm64-mac.zip",
+    "sha256": "3441d47f47b1718ad1cd1c62d9133a0ae0efb25824dcef94530c187a64192c9c",
+    "size": 125929817
   },
   "android": {
     "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV.apk",
-    "sha256": "ffdb2716124112ce7ee916edb21a8dec2a54e654607b17cb3b2b59a5e68766a1",
-    "size": 3410457
+    "sha256": "8cfff976726b2341a5357903b0bcc88f1f43625f6bad2d9aea3620fbae3868b2",
+    "size": 3412029
   }
 }
