@@ -1,19 +1,20 @@
 {
-  "version": "1.1.4",
-  "build": 1,
-  "published": "2026-12-20",
+  "version": "1.1.5",
+  "build": 4,
+  "published": "2026-12-21",
   "notes": [
-    "On-demand library cuts Fire TV and Mac memory use by 60 to 85 percent",
-    "Faster startup, smoother TV menus, and updated playback controls",
-    "Added Library speed test and 60 fps audio/video sync test under Performance settings",
-    "Updater now checks build numbers within the same version"
+    "TV: Back on Home leaves the app; with the menu open it closes the menu first",
+    "TV: Up from the wide tile moves the pointer to the row above instead of only scrolling",
+    "Tiles show the graphic title from the start (no swapping while you scroll), cleaned names, genres and time left"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.1.4-arm64-mac.zip",
-    "sha256": "b13d315c88040c0dad070dcb47b90bedfb50a1a3014148d7a2bd8551fae095c9",
-    "size": 125913673
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.1.5-arm64-mac.zip",
+    "sha256": "2f29b8ec47d9615e5681a2bcfe2bd5c1ada1691e08d960b69902cd73f1a8354f",
+    "size": 125928331
   },
   "android": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV.apk"
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV.apk",
+    "sha256": "ffdb2716124112ce7ee916edb21a8dec2a54e654607b17cb3b2b59a5e68766a1",
+    "size": 3410457
   }
 }
