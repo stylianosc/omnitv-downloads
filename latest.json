@@ -1,21 +1,22 @@
 {
-  "version": "1.1.10",
+  "version": "1.2.0",
   "build": 1,
-  "published": "2026-12-21",
+  "published": "2026-12-22",
   "notes": [
-    "Phone: films and series use the same compact tiles everywhere",
-    "Android phone: an episode that played sound over a black screen now switches to a player that can show its picture",
-    "The title and text on a wide tile leave more of the picture in view",
-    "TV: the loading line under long lists is no longer cut off, and Home in the left bar closes the Suggested pages"
+    "Much faster start: Home appears in about a third of the time on slow TVs",
+    "Search finishes in about half the time, and the remote no longer sticks while the library loads",
+    "Computer: the left and right arrow keys skip 15 seconds",
+    "The next episode button fills smoothly, and its countdown pauses with the video",
+    "Android and Fire TV: updating from inside the app works again (an older version needs one manual install)"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.1.10-arm64-mac.zip",
-    "sha256": "758aa758dc8d2933ca1bab4e35203de568e043f418a3865b24e0ffbe46d6d8d0",
-    "size": 125929471
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.2.0-arm64-mac.zip",
+    "sha256": "729b1d9bb6e50bb0c542e71c8e049466c846d3c3479e718a1576d2a22fd26900",
+    "size": 125941610
   },
   "android": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.1.10-build1.apk",
-    "sha256": "de4628ddc0101d2953ef4c5ec879dd7528c9fee88ba5c52c9d47ed3eb2ebcab6",
-    "size": 3411493
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.2.0-build1.apk",
+    "sha256": "2cf76322d2e37a12c3a62bdaaad06e8b51a34ff77604910562e2371810576165",
+    "size": 3453946
   }
 }
