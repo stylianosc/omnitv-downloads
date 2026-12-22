@@ -1,19 +1,21 @@
 {
-  "version": "1.2.1",
+  "version": "1.2.3",
   "build": 1,
   "published": "2026-12-22",
   "notes": [
-    "If an update cannot be installed inside the app, the download opens in your browser or in Downloader instead",
-    "New in 1.2: much faster start and search on slow TVs, arrow keys skip 15 seconds on a computer, and online subtitles without an account"
+    "Sound stays in time with the picture after a gap in the file (Mac), and after changing the audio delay (Android)",
+    "Online subtitles are named by their language, and several can be kept and switched between",
+    "Film and series pages: Download and Other sources sit together with the main buttons, and Back no longer covers the title on iPhone",
+    "Updates are also found on older Android TV devices"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.2.1-arm64-mac.zip",
-    "sha256": "c06c63ff4e1880e319c727420e3e878179668cd561a78f3c6f3069dedcdd9204",
-    "size": 125941986
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.2.3-arm64-mac.zip",
+    "sha256": "80052f36893edbe86233d1cc59b110d7238737719acc5725d48c5d16ac5115ee",
+    "size": 125958032
   },
   "android": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.2.1-build1.apk",
-    "sha256": "5603722d6140aa1933f2037a06579b872ffefc1c8d74a4fe991db6305396c0f9",
-    "size": 3454478
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.2.3-build1.apk",
+    "sha256": "0f50a026b1f04c68103779359eee1f43e38f7034517e67e8d431d556f2b93ca7",
+    "size": 3470022
   }
 }
