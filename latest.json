@@ -1,23 +1,24 @@
 {
-  "version": "1.2.4",
+  "version": "1.2.6",
   "build": 1,
   "published": "2026-12-22",
   "notes": [
-    "Subtitle delay and audio delay work on every device, with simple minus and plus buttons",
-    "TV: the app reacts to the first press much sooner after it opens",
-    "TV: buttons rest in grey and turn light blue only under the pointer",
-    "Downloaded subtitles no longer show marks such as </i>",
-    "A device keeps its place in your device list after the app is installed again, and the list is shorter",
-    "Fire TV: a new icon with the name on it (shown after a new installation)"
+    "TV: press and hold OK on any film or show to add it to your favourites or remove it",
+    "Favourite categories: they move to the top of the list. Hold OK on a category on TV, click its star on a computer, hold a finger on it on a phone",
+    "TV: categories open only when you press OK, and your place in the list is kept",
+    "TV: going back to Home no longer freezes the app",
+    "A series you have finished leaves Continue Watching",
+    "TV: the rating stars are one stop, so Trailer is one press away",
+    "The title above the list always shows the category you opened, and dark title logos can be read"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.2.4-arm64-mac.zip",
-    "sha256": "a9e985bae4958b410380f69142a8b05933755a74e6a3432781250dc394e4de9a",
-    "size": 125964535
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.2.6-arm64-mac.zip",
+    "sha256": "0ce80d26a210889e4aadd18188478b034d68a49b51fe05838672fd9d56169d65",
+    "size": 125967005
   },
   "android": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.2.4-build1.apk",
-    "sha256": "73f8c1a70e1a45e482eef4c5b73b700f0fe2f7918be4f4b51b161d8ddc1f1996",
-    "size": 3491990
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.2.6-build1.apk",
+    "sha256": "7856bb0ca84533e0a27f27d76c50eb51c416e797101e184f21e1a743887bfb30",
+    "size": 3494754
   }
 }
