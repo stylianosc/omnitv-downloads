@@ -1,21 +1,23 @@
 {
-  "version": "1.2.3",
+  "version": "1.2.4",
   "build": 1,
   "published": "2026-12-22",
   "notes": [
-    "Sound stays in time with the picture after a gap in the file (Mac), and after changing the audio delay (Android)",
-    "Online subtitles are named by their language, and several can be kept and switched between",
-    "Film and series pages: Download and Other sources sit together with the main buttons, and Back no longer covers the title on iPhone",
-    "Updates are also found on older Android TV devices"
+    "Subtitle delay and audio delay work on every device, with simple minus and plus buttons",
+    "TV: the app reacts to the first press much sooner after it opens",
+    "TV: buttons rest in grey and turn light blue only under the pointer",
+    "Downloaded subtitles no longer show marks such as </i>",
+    "A device keeps its place in your device list after the app is installed again, and the list is shorter",
+    "Fire TV: a new icon with the name on it (shown after a new installation)"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.2.3-arm64-mac.zip",
-    "sha256": "80052f36893edbe86233d1cc59b110d7238737719acc5725d48c5d16ac5115ee",
-    "size": 125958032
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.2.4-arm64-mac.zip",
+    "sha256": "a9e985bae4958b410380f69142a8b05933755a74e6a3432781250dc394e4de9a",
+    "size": 125964535
   },
   "android": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.2.3-build1.apk",
-    "sha256": "0f50a026b1f04c68103779359eee1f43e38f7034517e67e8d431d556f2b93ca7",
-    "size": 3470022
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.2.4-build1.apk",
+    "sha256": "73f8c1a70e1a45e482eef4c5b73b700f0fe2f7918be4f4b51b161d8ddc1f1996",
+    "size": 3491990
   }
 }
