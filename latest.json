@@ -1,22 +1,19 @@
 {
-  "version": "1.2.0",
+  "version": "1.2.1",
   "build": 1,
   "published": "2026-12-22",
   "notes": [
-    "Much faster start: Home appears in about a third of the time on slow TVs",
-    "Search finishes in about half the time, and the remote no longer sticks while the library loads",
-    "Computer: the left and right arrow keys skip 15 seconds",
-    "The next episode button fills smoothly, and its countdown pauses with the video",
-    "Android and Fire TV: updating from inside the app works again (an older version needs one manual install)"
+    "If an update cannot be installed inside the app, the download opens in your browser or in Downloader instead",
+    "New in 1.2: much faster start and search on slow TVs, arrow keys skip 15 seconds on a computer, and online subtitles without an account"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.2.0-arm64-mac.zip",
-    "sha256": "729b1d9bb6e50bb0c542e71c8e049466c846d3c3479e718a1576d2a22fd26900",
-    "size": 125941610
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.2.1-arm64-mac.zip",
+    "sha256": "c06c63ff4e1880e319c727420e3e878179668cd561a78f3c6f3069dedcdd9204",
+    "size": 125941986
   },
   "android": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.2.0-build1.apk",
-    "sha256": "2cf76322d2e37a12c3a62bdaaad06e8b51a34ff77604910562e2371810576165",
-    "size": 3453946
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.2.1-build1.apk",
+    "sha256": "5603722d6140aa1933f2037a06579b872ffefc1c8d74a4fe991db6305396c0f9",
+    "size": 3454478
   }
 }
