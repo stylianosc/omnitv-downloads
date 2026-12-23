@@ -1,23 +1,21 @@
 {
-  "version": "1.2.10",
+  "version": "1.2.11",
   "build": 1,
   "published": "2026-12-23",
   "notes": [
-    "Back goes to exactly where you were: the same search results, list and place",
-    "Return on the keyboard shows the search results; search tiles name their category",
-    "TV search: a heart on the tiles, hold OK to add to favourites",
-    "All Movies and All Series open at once, and titles are no longer shown twice",
-    "Recommendations and trailers look like the other tiles; the list of devices to download on is no longer cut off",
-    "Phones: sort and filters in one row"
+    "Recommendations show only titles from your playlists",
+    "Send a whole show, a season, an episode or a film to another device to download, also from a TV",
+    "Clearer title pages: Back lines up with the text and the buttons fill their rows",
+    "Android and TV: a video with sound but no picture is tried a second way, and the app says what kind of video it is if that fails"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.2.10-arm64-mac.zip",
-    "sha256": "fa9f44c290a38edfcf8957685ae93ca670e4130f6bb48260f73252cfa7edb3f6",
-    "size": 125972457
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.2.11-arm64-mac.zip",
+    "sha256": "9936a997e1120d9683fb758d3d8fcd453009e59cbdda7ee6cdc3350cd663aff5",
+    "size": 125972862
   },
   "android": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.2.10-build1.apk",
-    "sha256": "9502ecbb4cdf2b9ddbff4d0f77345c82afc382a4d855fe11adfba75306de54dd",
-    "size": 3499714
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.2.11-build1.apk",
+    "sha256": "829b9c498b2efc14ab3ee6e6d1612dd51da25d4acdb65dcf314ef21896514017",
+    "size": 3501150
   }
 }
