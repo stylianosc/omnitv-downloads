@@ -1,21 +1,22 @@
 {
-  "version": "1.2.11",
-  "build": 1,
+  "version": "1.2.12",
+  "build": 2,
   "published": "2026-12-23",
   "notes": [
-    "Recommendations show only titles from your playlists",
-    "Send a whole show, a season, an episode or a film to another device to download, also from a TV",
-    "Clearer title pages: Back lines up with the text and the buttons fill their rows",
-    "Android and TV: a video with sound but no picture is tried a second way, and the app says what kind of video it is if that fails"
+    "One Download button: choose what to download (whole show or a season) and on which device",
+    "Movies, Series and the TV Guide open faster, and long lists stay fast as you scroll",
+    "Auto-Play Next Episode can now be switched off: a Next episode button waits for you",
+    "Phones: lists no longer stop at the first 48 titles",
+    "Home shows Live Sports and suggestions only when you have a playlist"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.2.11-arm64-mac.zip",
-    "sha256": "9936a997e1120d9683fb758d3d8fcd453009e59cbdda7ee6cdc3350cd663aff5",
-    "size": 125972862
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.2.12-arm64-mac.zip",
+    "sha256": "6753f8a7c578b7a9486d5ae38256a3d0e728891fb08bd860e737abc1f1b0c151",
+    "size": 125975903
   },
   "android": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.2.11-build1.apk",
-    "sha256": "829b9c498b2efc14ab3ee6e6d1612dd51da25d4acdb65dcf314ef21896514017",
-    "size": 3501150
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.2.12-build2.apk",
+    "sha256": "4ca5472dfcc1f0e8d56a914eaa961c51de021a8085218105ea6cea90c655f73f",
+    "size": 3502990
   }
 }
