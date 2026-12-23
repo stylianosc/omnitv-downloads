@@ -1,24 +1,18 @@
 {
-  "version": "1.2.6",
+  "version": "1.2.7",
   "build": 1,
-  "published": "2026-12-22",
+  "published": "2026-12-23",
   "notes": [
-    "TV: press and hold OK on any film or show to add it to your favourites or remove it",
-    "Favourite categories: they move to the top of the list. Hold OK on a category on TV, click its star on a computer, hold a finger on it on a phone",
-    "TV: categories open only when you press OK, and your place in the list is kept",
-    "TV: going back to Home no longer freezes the app",
-    "A series you have finished leaves Continue Watching",
-    "TV: the rating stars are one stop, so Trailer is one press away",
-    "The title above the list always shows the category you opened, and dark title logos can be read"
+    "All Movies and All Series open right away. Titles no longer show twice when a playlist was saved under two addresses. Icons and List always stay at the top right."
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.2.6-arm64-mac.zip",
-    "sha256": "0ce80d26a210889e4aadd18188478b034d68a49b51fe05838672fd9d56169d65",
-    "size": 125967005
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.2.7-arm64-mac.zip",
+    "sha256": "885bbd2f24be2e4fa32959ecdaf77926808cafc5d3c06cb0119f13e59fa364ca",
+    "size": 125969894
   },
   "android": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.2.6-build1.apk",
-    "sha256": "7856bb0ca84533e0a27f27d76c50eb51c416e797101e184f21e1a743887bfb30",
-    "size": 3494754
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.2.7-build1.apk",
+    "sha256": "e2c552d5bede03f238c0a2c0b37cc22c9913e710ee847af2e436217b0d817016",
+    "size": 3497158
   }
 }
