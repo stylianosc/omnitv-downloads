@@ -1,24 +1,23 @@
 {
-  "version": "1.3.0",
+  "version": "1.3.1",
   "build": 1,
-  "published": "2026-12-23",
+  "published": "2026-12-24",
   "notes": [
-    "Dolby Vision films that showed no picture on some Android boxes are now converted by the app",
-    "Asks when another device on your account is already watching, and can stop it there (Settings > Accounts & privacy)",
-    "TV: rows scroll sideways, and the right half of the screen leads to View all",
-    "Download asks for the device, the season and the episodes; new Cancel all downloads button",
-    "The actor window shows the whole career matched with your playlists, and Back works better across the screens",
-    "Lists no longer stop loading part way",
-    "Hold Back for 5 seconds to send a report"
+    "Skipping 15 seconds shows on the timeline on every device; on a TV, Left and Right skip without bringing up the controls",
+    "Phone: double tap on the sides of the picture skips 10 seconds",
+    "Downloads: choose whole seasons first, or open one and choose episodes",
+    "TV: moving Left in a scrolled row stays in the row, and settings pages scroll all the way to the top",
+    "The actor window shows only what your playlists have, also for Greek titles",
+    "Removing a title from Continue Watching names the show, not the episode"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.3.0-arm64-mac.zip",
-    "sha256": "23d4fa2152e7abc46bec105d27e3983720c0fbce11a1a2ecd04d54f75b63ae3c",
-    "size": 125983297
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.3.1-arm64-mac.zip",
+    "sha256": "54146cadda500db7dddf67bc0e8dd290c4a94c5e127d47c058f285af5e44f358",
+    "size": 126000628
   },
   "android": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.3.0-build1.apk",
-    "sha256": "0bfd835e4b5b3a77d177e07a99a69b5ca85729b1fa33a04fc4cfc98692883b5d",
-    "size": 3523738
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.3.1-build1.apk",
+    "sha256": "7cb6deba756de2273b90960b0206674611a6d54aeb6afe3ae15e53d6e95bb534",
+    "size": 3541680
   }
 }
