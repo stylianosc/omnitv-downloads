@@ -1,22 +1,22 @@
 {
-  "version": "1.3.2",
+  "version": "1.3.3",
   "build": 1,
   "published": "2026-12-24",
   "notes": [
-    "Simpler Settings: fewer menus, fewer buttons on each screen, and the rare options behind More options",
-    "Phones show the heart on tiles again, and the heart stays visible on white posters",
-    "The rating and the description appear at once when a tile opens",
-    "On phones, tablets and computers, search, sort and Filters stay in place while a list scrolls",
-    "Actor window: All, Movies and Series, with each title once"
+    "Filters and the actor window open much faster, and windows keep their size",
+    "Every film and series tile shows its genre, and actors' photos appear at once",
+    "New: choose what the left bar shows, and in which order (Settings > Appearance > Left bar)",
+    "New: a scroll bar on long lists. Closing a window brings you back to the page you were on",
+    "Pictures and details now come from your playlist and free sources. To go back: Settings > System > Help & feedback > Paid version preview"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.3.2-arm64-mac.zip",
-    "sha256": "0704ad5b10a95c7c0ab39fb06a71610e499480df91563e04587f5e590f0e44ff",
-    "size": 126001457
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.3.3-arm64-mac.zip",
+    "sha256": "f46b112c27a5eb5c1d52bb36283e17202faccb5055e3f4b6fa3a5496bf8a2c61",
+    "size": 126006286
   },
   "android": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.3.2-build1.apk",
-    "sha256": "1bb3e9615cacb2544f4627cd87fb49361ce0f21106d3c680f902837d428d463e",
-    "size": 3542572
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.3.3-build1.apk",
+    "sha256": "04ff79d24b451d744f5a743683b9bc6a81447a91c1c7a156d9f8d20016b7f304",
+    "size": 3547367
   }
 }
