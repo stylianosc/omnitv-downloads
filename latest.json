@@ -1,19 +1,19 @@
 {
-  "version": "1.3.8",
+  "version": "1.3.9",
   "build": 1,
   "published": "2026-12-25",
   "notes": [
-    "Wide tiles open sharp and at once: nothing blurred any more",
-    "A TV loads the wide pictures of all the tiles on screen ahead"
+    "A film without a wide picture shows its whole poster, sharp, beside the text: nothing faded or blurred",
+    "Wide tiles open sharp and at once"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.3.8-arm64-mac.zip",
-    "sha256": "0b6156cd32702f7bfefb748be09570c310ea101c696d5e86d2334a83962bfab4",
-    "size": 126016311
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.3.9-arm64-mac.zip",
+    "sha256": "840acd748a65ad8707d21037a4b88dd830c012af5e11b77d07e0c249522dc43a",
+    "size": 126016321
   },
   "android": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.3.8-build1.apk",
-    "sha256": "23cd1fa8c713b5957b891f2929f2c8691c4f8d8ee0e4aab1074d033633f57404",
-    "size": 3558135
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.3.9-build1.apk",
+    "sha256": "eba2eb8e66d83f3c06562171d3fd92b077cc15a26673ea5f8e34dc606f0eedbd",
+    "size": 3558215
   }
 }
