@@ -1,21 +1,19 @@
 {
-  "version": "1.3.4",
+  "version": "1.3.5",
   "build": 1,
   "published": "2026-12-25",
   "notes": [
-    "One tile per title in All, even when your playlist has it several times",
-    "Rotten Tomatoes and Metacritic scores beside the rating, and Dolby tags",
-    "Actor pages open much faster and use the same tiles as Home",
-    "Skips are 15 seconds everywhere and count up in a circle and on the timeline"
+    "Tiles at the edge of a row widen and move in one smooth motion",
+    "An opened tile no longer closes by itself while its row moves"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.3.4-arm64-mac.zip",
-    "sha256": "f19844b186a87364025268724a12903fff66d301ee5266ee9b493b9009a6ae93",
-    "size": 126013280
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.3.5-arm64-mac.zip",
+    "sha256": "4a91758255bceec9752f33c054c652e765eb1f8e94f9eb3c2bb32517db07b18e",
+    "size": 126013851
   },
   "android": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.3.4-build1.apk",
-    "sha256": "01ca9ed762788ff0b48e35874f79b08cb92dee7c34046477045e3b73288cbfda",
-    "size": 3555595
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.3.5-build1.apk",
+    "sha256": "a5a85acbbc15b09299b9812d949b74abc41fb639fc2be6373b80b75a081be000",
+    "size": 3555935
   }
 }
