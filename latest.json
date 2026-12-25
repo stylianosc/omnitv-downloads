@@ -1,19 +1,22 @@
 {
-  "version": "1.3.9",
+  "version": "1.4.0",
   "build": 1,
   "published": "2026-12-25",
   "notes": [
-    "A film without a wide picture shows its whole poster, sharp, beside the text: nothing faded or blurred",
-    "Wide tiles open sharp and at once"
+    "Directors and creators have their own row, with photos and their other titles",
+    "The search finds actors and directors",
+    "Hold OK on a Continue Watching tile to remove it",
+    "Wide tiles open with their picture already there",
+    "The keyboard stays open on Android TV; Greek genres and names in English"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.3.9-arm64-mac.zip",
-    "sha256": "840acd748a65ad8707d21037a4b88dd830c012af5e11b77d07e0c249522dc43a",
-    "size": 126016321
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.4.0-arm64-mac.zip",
+    "sha256": "8037b7adef4e2b43f5587e4fcb56368347e365f95711f2be1142ca5735b126df",
+    "size": 126023386
   },
   "android": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.3.9-build1.apk",
-    "sha256": "eba2eb8e66d83f3c06562171d3fd92b077cc15a26673ea5f8e34dc606f0eedbd",
-    "size": 3558215
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.4.0-build1.apk",
+    "sha256": "ff9fc240e228d2b3cf010c827d9896cc96869e2617c9c5891f24695802180c06",
+    "size": 3565247
   }
 }
