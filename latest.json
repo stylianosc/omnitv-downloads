@@ -1,20 +1,18 @@
 {
-  "version": "1.4.1",
+  "version": "1.4.2",
   "build": 1,
   "published": "2026-12-25",
   "notes": [
-    "The window of an actor or director shows the best copy of each title",
-    "Buttons on a phone go back to their own colour after a tap",
-    "Less empty space on the page of a film or show"
+    "The numbers of films and series count everything in your playlist again, copies included"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.4.1-arm64-mac.zip",
-    "sha256": "2543e566a06b010c3d1ca1297f3df58eb778bf7ec0e7660e10bdb8751be2375d",
-    "size": 126023794
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.4.2-arm64-mac.zip",
+    "sha256": "2c81674e9a220d7e2d469f1f02be1087711dad6133777d259a9be830928b8d19",
+    "size": 126023738
   },
   "android": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.4.1-build1.apk",
-    "sha256": "88de18e6acb2be603c5dd3400295f07347c30747916701c17a6ba01db78d9062",
-    "size": 3565815
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.4.2-build1.apk",
+    "sha256": "0bf07ac00dae2454673d8a4d066ed11a65cbd0055f7ee32e34ff1e9ef0d3c7fd",
+    "size": 3565707
   }
 }
