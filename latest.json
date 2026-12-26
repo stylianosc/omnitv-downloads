@@ -1,21 +1,20 @@
 {
-  "version": "1.4.4",
+  "version": "1.4.5",
   "build": 1,
   "published": "2026-12-26",
   "notes": [
-    "Wide tiles open at once, with the poster until the wide picture arrives",
-    "Settings are simpler: sorted by name, fewer buttons on a page, and your account has a screen of its own",
-    "Deleting your account works",
-    "No recovery code screen for a moment after signing in"
+    "On a phone, your account is a card at the top of More",
+    "Sign out is a red button of its own",
+    "Delete account moved: press your name on the account page"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.4.4-arm64-mac.zip",
-    "sha256": "21232fb19cf3c840c28da8fb54bb19b1e572df19162e9c47a3ef9a7e9fd7f116",
-    "size": 126027968
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.4.5-arm64-mac.zip",
+    "sha256": "8749cdde8a0cc37a4679133a39ad5ef978599a43abd26cc302080279181887fe",
+    "size": 126028450
   },
   "android": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.4.4-build1.apk",
-    "sha256": "faf68124d6cf29d12eaaa49c05a220ae9bb65ad0d6a58c579c1695efb24ae1cf",
-    "size": 3568461
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.4.5-build1.apk",
+    "sha256": "6fc51af3bf5f3444726d87cbe9b0ef474cbeb3cfa0d888f32baace21c890e05a",
+    "size": 3568913
   }
 }
