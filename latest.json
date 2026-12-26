@@ -1,18 +1,18 @@
 {
-  "version": "1.4.2",
+  "version": "1.4.3",
   "build": 1,
-  "published": "2026-12-25",
+  "published": "2026-12-26",
   "notes": [
-    "The numbers of films and series count everything in your playlist again, copies included"
+    "Films and series without a background picture now fill the screen with their poster"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.4.2-arm64-mac.zip",
-    "sha256": "2c81674e9a220d7e2d469f1f02be1087711dad6133777d259a9be830928b8d19",
-    "size": 126023738
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.4.3-arm64-mac.zip",
+    "sha256": "86ac39da793310a817ac2e66f515fa334d921cecc2463d18453883aa4fd79a79",
+    "size": 126023652
   },
   "android": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.4.2-build1.apk",
-    "sha256": "0bf07ac00dae2454673d8a4d066ed11a65cbd0055f7ee32e34ff1e9ef0d3c7fd",
-    "size": 3565707
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.4.3-build1.apk",
+    "sha256": "dbbc9a77bba4aba4db45158023c3a154cd436e001814ad4256467a017edb2eb1",
+    "size": 3565527
   }
 }
