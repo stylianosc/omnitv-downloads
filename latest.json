@@ -1,20 +1,24 @@
 {
-  "version": "1.4.5",
+  "version": "1.5.0",
   "build": 1,
-  "published": "2026-12-26",
+  "published": "2026-12-27",
   "notes": [
-    "On a phone, your account is a card at the top of More",
-    "Sign out is a red button of its own",
-    "Delete account moved: press your name on the account page"
+    "New: Live Sports from your own TV guide, with team crests, league names and every channel that shows the match",
+    "OmniTV is now a paid app: everything is free for 7 days, then choose a plan or enter a code",
+    "Skipping speeds up while you hold the button, and changing the sound track is faster",
+    "On Android, OmniTV puts the colours of Dolby Vision films right by itself where the TV cannot",
+    "Lighter options menu on TV, and subtitles in one language at a time",
+    "Many fixes for the TV remote, search and settings",
+    "The privacy policy now covers the trial, plans and payments"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.4.5-arm64-mac.zip",
-    "sha256": "8749cdde8a0cc37a4679133a39ad5ef978599a43abd26cc302080279181887fe",
-    "size": 126028450
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.0-arm64-mac.zip",
+    "sha256": "6675c188f18e3d6e3b54494b94cabe5f6ae671f7a4936e78afd737d60048cffb",
+    "size": 126374655
   },
   "android": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.4.5-build1.apk",
-    "sha256": "6fc51af3bf5f3444726d87cbe9b0ef474cbeb3cfa0d888f32baace21c890e05a",
-    "size": 3568913
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.0-build1.apk",
+    "sha256": "c1d76ac6702fca35f49c9e04337807a140c63e215251da1da3554f4bf9dbac3d",
+    "size": 3912994
   }
 }
