@@ -1,24 +1,20 @@
 {
-  "version": "1.5.1",
+  "version": "1.5.2",
   "build": 1,
   "published": "2026-12-27",
   "notes": [
-    "Live Sports shows other days too: up to a week back and two weeks ahead, as far as your TV guide goes",
-    "A match that is over can be watched from its start on channels with Catchup",
-    "Team names from Greek guides are shown in English, with the right league",
-    "A series you are watching shows Continue at once, and the source you chose stays selected",
-    "The best quality is offered first, and episode tiles are bigger",
-    "Back from a title opened in Continue Watching leads to Home",
-    "Your plan shows on all your devices sooner"
+    "Opening a series from another series' page no longer shows the first one's Continue button, which could play the wrong series",
+    "Episodes are in one row that scrolls sideways and starts at the one you are on",
+    "Series in Continue Watching show their episodes almost at once"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.1-arm64-mac.zip",
-    "sha256": "5d64a9475c3fe3c387ad7787643f550da4b296bb31d7ff16fb976d74ac120cb5",
-    "size": 126379638
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.2-arm64-mac.zip",
+    "sha256": "4e21f7b43ef6d7d08170633a558510c6fdde9abef6397ab74905f3ce6c6e58fa",
+    "size": 126380391
   },
   "android": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.1-build1.apk",
-    "sha256": "6551be0999779464cce9bfc6f3301d66624ded190c4cc88c98f7c5777fb8896e",
-    "size": 3918758
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.2-build1.apk",
+    "sha256": "aa8f5280f0da9b637e7b53584cd8cef3313dcf4db382d91b00f4926914003107",
+    "size": 3919618
   }
 }
