@@ -1,20 +1,23 @@
 {
-  "version": "1.5.2",
+  "version": "1.5.3",
   "build": 1,
-  "published": "2026-12-27",
+  "published": "2026-12-28",
   "notes": [
-    "Opening a series from another series' page no longer shows the first one's Continue button, which could play the wrong series",
-    "Episodes are in one row that scrolls sideways and starts at the one you are on",
-    "Series in Continue Watching show their episodes almost at once"
+    "Playback options are in three groups: Audio, Subtitles and Video. Aspect ratio and speed are in Video, subtitle delay, size and colour in Subtitle settings",
+    "Movies, Series and their favourites can be filtered by genre, year and every rating you have switched on",
+    "Skip Intro and Skip Recap go away after 5 seconds and come back when you press a key",
+    "Holding Left or Right moves smoothly along the time line and speeds up",
+    "TV Guide, Search and moving between pages are faster",
+    "The channel list no longer jumps back to the top"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.2-arm64-mac.zip",
-    "sha256": "4e21f7b43ef6d7d08170633a558510c6fdde9abef6397ab74905f3ce6c6e58fa",
-    "size": 126380391
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.3-arm64-mac.zip",
+    "sha256": "f4ff2c9acfcc496a80b587cd271851f1dae009019395c929a80c021821df6449",
+    "size": 126922582
   },
   "android": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.2-build1.apk",
-    "sha256": "aa8f5280f0da9b637e7b53584cd8cef3313dcf4db382d91b00f4926914003107",
-    "size": 3919618
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.3-build1.apk",
+    "sha256": "93c3112d48f420ee85eb118d9ac39681f39ab7497b3ef0735f94fecbc65b16f6",
+    "size": 4499554
   }
 }
