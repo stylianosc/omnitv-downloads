@@ -1,19 +1,21 @@
 {
-  "version": "1.5.6",
+  "version": "1.5.7",
   "build": 1,
   "published": "2026-12-29",
   "notes": [
-    "The Next episode and Skip intro buttons know more episodes (skip data also from TheIntroDB)",
-    "Live Sports: crests for Körfez, CSM Târgu Mureș and French men's volleyball"
+    "Live Sports: follow a match with the star on its tile, and get a message 10 minutes before it starts",
+    "Live Sports: clearer match tiles with larger crests, and wider on TV",
+    "Live Sports: TVs keep showing today's matches when the TV guide is old, and many more crests",
+    "Favourite teams are gold and favourite leagues blue; choose leagues in Settings"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.6-arm64-mac.zip",
-    "sha256": "e3feb0b3ba37d760a6adbd3c0a9a756003024ffbbd6714772f43f72e55e2b3b4",
-    "size": 126961775
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.7-arm64-mac.zip",
+    "sha256": "75a4b816b21cbd4ae35133c47fb0254ea085a015ff6bc931e8d3dd572bf4ec66",
+    "size": 126975651
   },
   "android": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.6-build1.apk",
-    "sha256": "c70e24a4f0a8a916adf98cd315367511daf3ba9532f8bf2829485a537db567ce",
-    "size": 4539466
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.7-build1.apk",
+    "sha256": "9b3e1efcff5be812d3f2d2b77d9b46ef25def30bc730eabbd853b3f0d9e10c7f",
+    "size": 4554590
   }
 }
