@@ -1,22 +1,19 @@
 {
-  "version": "1.5.5",
+  "version": "1.5.6",
   "build": 1,
   "published": "2026-12-29",
   "notes": [
-    "Next episode also appears when you jump into the credits",
-    "Live Sports: about 2,250 club crests, and dark ones have a light edge",
-    "Live Sports: tomorrow's matches are there sooner, and more leagues are recognised",
-    "Holding left or right moves faster along the timeline",
-    "Developer options are now under System"
+    "The Next episode and Skip intro buttons know more episodes (skip data also from TheIntroDB)",
+    "Live Sports: crests for Körfez, CSM Târgu Mureș and French men's volleyball"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.5-arm64-mac.zip",
-    "sha256": "15848b70c43468fd4628df5184f67aa8abd22e65234d7c6cfd01e8814934881d",
-    "size": 126959878
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.6-arm64-mac.zip",
+    "sha256": "e3feb0b3ba37d760a6adbd3c0a9a756003024ffbbd6714772f43f72e55e2b3b4",
+    "size": 126961775
   },
   "android": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.5-build1.apk",
-    "sha256": "4112b5451867e60ad89cd6eb34e6f0dd5374ace1a103ddce73c7c56ffd465ed5",
-    "size": 4538078
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.6-build1.apk",
+    "sha256": "c70e24a4f0a8a916adf98cd315367511daf3ba9532f8bf2829485a537db567ce",
+    "size": 4539466
   }
 }
