@@ -1,21 +1,18 @@
 {
-  "version": "1.5.7",
+  "version": "1.5.8",
   "build": 1,
   "published": "2026-12-29",
   "notes": [
-    "Live Sports: follow a match with the star on its tile, and get a message 10 minutes before it starts",
-    "Live Sports: clearer match tiles with larger crests, and wider on TV",
-    "Live Sports: TVs keep showing today's matches when the TV guide is old, and many more crests",
-    "Favourite teams are gold and favourite leagues blue; choose leagues in Settings"
+    "The star of a match stays visible on the tile you are on. The prices moved to Settings, About, Legal."
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.7-arm64-mac.zip",
-    "sha256": "75a4b816b21cbd4ae35133c47fb0254ea085a015ff6bc931e8d3dd572bf4ec66",
-    "size": 126975651
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.8-arm64-mac.zip",
+    "sha256": "d98e234296b2ad2cba19321ac0adcf06f9c838cc17fc5549815ca91ba9276aec",
+    "size": 126975940
   },
   "android": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.7-build1.apk",
-    "sha256": "9b3e1efcff5be812d3f2d2b77d9b46ef25def30bc730eabbd853b3f0d9e10c7f",
-    "size": 4554590
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.8-build1.apk",
+    "sha256": "f43df3315180ee9e055331ccd1402b10c1e4c022604c2e9e760a8f07a05f6f9e",
+    "size": 4554662
   }
 }
