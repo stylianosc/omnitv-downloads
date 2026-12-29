@@ -1,21 +1,22 @@
 {
-  "version": "1.5.4",
+  "version": "1.5.5",
   "build": 1,
-  "published": "2026-12-28",
+  "published": "2026-12-29",
   "notes": [
-    "Holding Left or Right starts at once, moves smoothly in round steps, and the video loads only once, when you stop",
-    "Skip Intro, Skip Recap and Next episode no longer take the pointer while you move or use the controls, and Back leaves them alone",
-    "Skip Intro and Skip Recap appear once the video is playing; the Undo button is gone",
-    "Next episode counts down from the start of the credits, where that is known"
+    "Next episode also appears when you jump into the credits",
+    "Live Sports: about 2,250 club crests, and dark ones have a light edge",
+    "Live Sports: tomorrow's matches are there sooner, and more leagues are recognised",
+    "Holding left or right moves faster along the timeline",
+    "Developer options are now under System"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.4-arm64-mac.zip",
-    "sha256": "20d247fcb2586b0e6ebbba3e6655bda5b334aefac9160c6f22b722fdcbcfdea0",
-    "size": 126923479
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.5-arm64-mac.zip",
+    "sha256": "15848b70c43468fd4628df5184f67aa8abd22e65234d7c6cfd01e8814934881d",
+    "size": 126959878
   },
   "android": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.4-build1.apk",
-    "sha256": "06e29c10a5c509d6f21d307cde86b777939ec17963535b710fde144614468ce6",
-    "size": 4500202
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.5-build1.apk",
+    "sha256": "4112b5451867e60ad89cd6eb34e6f0dd5374ace1a103ddce73c7c56ffd465ed5",
+    "size": 4538078
   }
 }
