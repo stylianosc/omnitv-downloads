@@ -1,5 +1,5 @@
 {
-  "version": "1.5.9",
+  "version": "1.5.10",
   "build": 1,
   "published": "2026-12-30",
   "notes": [
@@ -8,13 +8,13 @@
     "Live TV guide sync fix, automatic stream recovery after VPN/network switches & faster startup."
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.9-arm64-mac.zip",
-    "sha256": "0431ec1b4f5b1c088ea51a74dda7ec5fea17960af581f747a05977a43104a390",
-    "size": 127124898
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.10-arm64-mac.zip",
+    "sha256": "85196f89529a768e7315f4627ab28881dc632e13d00d45057504914550cf0ba5",
+    "size": 127124541
   },
   "android": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.9-build1.apk",
-    "sha256": "3e56b21ef04156078fbee2768473e91206bf5fede6c86bd4a30bebb3cb80b6d9",
-    "size": 4722763
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.10-build1.apk",
+    "sha256": "9bcffa03139b5128a34fbf35c9bf19bc374a4af19cac8d162e39d6b7bd7b7845",
+    "size": 4722755
   }
 }
