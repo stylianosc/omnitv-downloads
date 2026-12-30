@@ -1,18 +1,20 @@
 {
-  "version": "1.5.8",
+  "version": "1.5.9",
   "build": 1,
-  "published": "2026-12-29",
+  "published": "2026-12-30",
   "notes": [
-    "The star of a match stays visible on the tile you are on. The prices moved to Settings, About, Legal."
+    "Unified filters for movies, series & suggested rows with 90+/9+ ratings and 1080p.",
+    "High-res episode stills, overflow-aware synopses & matching critic ratings on tiles and details.",
+    "Live TV guide sync fix, automatic stream recovery after VPN/network switches & faster startup."
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.8-arm64-mac.zip",
-    "sha256": "d98e234296b2ad2cba19321ac0adcf06f9c838cc17fc5549815ca91ba9276aec",
-    "size": 126975940
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.9-arm64-mac.zip",
+    "sha256": "0431ec1b4f5b1c088ea51a74dda7ec5fea17960af581f747a05977a43104a390",
+    "size": 127124898
   },
   "android": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.8-build1.apk",
-    "sha256": "f43df3315180ee9e055331ccd1402b10c1e4c022604c2e9e760a8f07a05f6f9e",
-    "size": 4554662
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.9-build1.apk",
+    "sha256": "3e56b21ef04156078fbee2768473e91206bf5fede6c86bd4a30bebb3cb80b6d9",
+    "size": 4722763
   }
 }
