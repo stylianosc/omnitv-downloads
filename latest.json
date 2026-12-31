@@ -1,20 +1,19 @@
 {
-  "version": "1.5.10",
+  "version": "1.5.12",
   "build": 1,
-  "published": "2026-12-30",
+  "published": "2026-12-31",
   "notes": [
-    "Unified filters for movies, series & suggested rows with 90+/9+ ratings and 1080p.",
-    "High-res episode stills, overflow-aware synopses & matching critic ratings on tiles and details.",
-    "Live TV guide sync fix, automatic stream recovery after VPN/network switches & faster startup."
+    "Cross-source episode resume, persistent chosen sources across movies & series, and synced Ratings settings.",
+    "Fixed Series & Movies category sidebar scroll and moved Version & updates inside System > About."
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.10-arm64-mac.zip",
-    "sha256": "85196f89529a768e7315f4627ab28881dc632e13d00d45057504914550cf0ba5",
-    "size": 127124541
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.12-arm64-mac.zip",
+    "sha256": "9278aa948a483c3e717d916891e174bac95864c6064382abef0afbddca05e4d9",
+    "size": 127127309
   },
   "android": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.10-build1.apk",
-    "sha256": "9bcffa03139b5128a34fbf35c9bf19bc374a4af19cac8d162e39d6b7bd7b7845",
-    "size": 4722755
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.12-build1.apk",
+    "sha256": "5340b0c44be8ae297fe9a8e1224270b88a4d9ef9386af6940f90cc8106585b39",
+    "size": 4725567
   }
 }
