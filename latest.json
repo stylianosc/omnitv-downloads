@@ -1,20 +1,25 @@
 {
-  "version": "1.5.26",
-  "build": 1,
+  "version": "1.5.27",
   "published": "2027-01-01",
   "notes": [
-    "Other sources on live channels, and catchup fixes",
-    "Drag and drop category groups and keyword chips",
-    "Samsung TV fixes and bug fixes"
+    "Update notices on Samsung and LG TVs",
+    "Category sidebar stays put when browsing",
+    "Bug fixes"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.26-arm64-mac.zip",
-    "sha256": "e4e8cc4090aad3cc149017885589c95d65de43665761c288ff21d4df9e75bc02",
-    "size": 127273757
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.27-arm64-mac.zip",
+    "sha256": "f2b382661448488d760604a9a0b611bb7810214fd08c804ad10eb7caebe38a81",
+    "size": 127273835
   },
   "android": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.26-build1.apk",
-    "sha256": "8e2cde19044c8e8585fd88df23e14ac3f77803dba9cff26d72b20d4553a3be62",
-    "size": 4875579
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.27-build0.apk",
+    "sha256": "06fc0ceceb1886515dc1c2a0b7b472d87ab40685dd26a7e55a6566789266cb41",
+    "size": 4876203
+  },
+  "tizen": {
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-samsung.wgt"
+  },
+  "webos": {
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-webos.ipk"
   }
 }
