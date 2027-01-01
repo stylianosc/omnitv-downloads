@@ -1,18 +1,21 @@
 {
-  "version": "1.5.17",
+  "version": "1.5.18",
   "build": 1,
   "published": "2027-01-01",
   "notes": [
-    "On TV, after you play a film or episode, Back from its page returns to the tile you opened it from."
+    "A playlist address typed without http now works when the provider only answers on http.",
+    "Live Sports: schools, colleges and clubs with similar names are no longer mixed up, and many more teams have their crest.",
+    "Sort buttons show an arrow: press again to turn the order round. Movies can be sorted by year.",
+    "On TV, Left from the categories reaches the menu, and the guide shows the earlier programme in full."
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.17-arm64-mac.zip",
-    "sha256": "23a8be713beb86537a8e78d7eb4ceccad92602e94b1c463c2b69b76696b1f2ad",
-    "size": 127143514
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.18-arm64-mac.zip",
+    "sha256": "7cb588ef25c61512b9cec292a55183d9a277397678085046ef384fce80b9c150",
+    "size": 127168720
   },
   "android": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.17-build1.apk",
-    "sha256": "6fe1af92aa4f92340f60e6118f914614f822e08d33efb05463a91e54605044f2",
-    "size": 4740987
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.18-build1.apk",
+    "sha256": "273421447c09c121f90895026053ddaa5ab1c77325c9285c1346173b25b05130",
+    "size": 4769335
   }
 }
