@@ -12,3 +12,7 @@ Every link below always points at the newest build.
 | iPhone / iPad | not a download | Apple only allows installing through TestFlight or the App Store, which need an Apple Developer account. Not published yet. |
 
 `latest.json` and `latest.json.sig` are the signed update notice the apps check; they are not meant to be opened by hand.
+
+## Redistribution (Apps2Samsung)
+
+`OmniTV-samsung.wgt` is proprietary freeware published by its author, Stylianos Charalampous, who grants permission for redistribution in the Apps2Samsung community catalog. It includes no built-in channels, movies, or playlists.
