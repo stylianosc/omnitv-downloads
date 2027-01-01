@@ -1,22 +1,18 @@
 {
-  "version": "1.5.16",
+  "version": "1.5.17",
   "build": 1,
   "published": "2027-01-01",
   "notes": [
-    "Fixes for Samsung and LG TVs from 2022 to 2024: the library loads, and windows, colours and the remote's pointer show correctly.",
-    "New: Try the demo opens invented channels, films and series with one press, before you add a playlist.",
-    "New: Simkl, subtitles from SubDL and SubSource, and syncing with Plex, Jellyfin and Emby. A server that is off does not empty its library.",
-    "Fixed a crash on the Mac with .ts films.",
-    "On TV, Play is selected when a film or show opens."
+    "On TV, after you play a film or episode, Back from its page returns to the tile you opened it from."
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.16-arm64-mac.zip",
-    "sha256": "f3ae7efb39fafb88afedac7511adc7196d3fc21def71650ccfffdd7af1776f75",
-    "size": 127142644
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.17-arm64-mac.zip",
+    "sha256": "23a8be713beb86537a8e78d7eb4ceccad92602e94b1c463c2b69b76696b1f2ad",
+    "size": 127143514
   },
   "android": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.16-build1.apk",
-    "sha256": "004788bec0909b457574f1981742a1f40ba4454275909fb3df18a7aa721e054a",
-    "size": 4740851
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.17-build1.apk",
+    "sha256": "6fe1af92aa4f92340f60e6118f914614f822e08d33efb05463a91e54605044f2",
+    "size": 4740987
   }
 }
