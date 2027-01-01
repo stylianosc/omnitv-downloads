@@ -1,20 +1,21 @@
 {
-  "version": "1.5.20",
+  "version": "1.5.21",
   "build": 1,
   "published": "2027-01-01",
   "notes": [
-    "Live Sports: 183 countries to choose from, and many more leagues and crests",
-    "Fixed channels of another match offered on a match",
-    "Repeats of old matches no longer listed"
+    "Hidden divisions and men's or women's sports stay hidden when you switch a country off and on",
+    "World is now called International, and the big tennis tournaments are there",
+    "The chosen tab in Settings can be read under the pointer",
+    "New crests for Ethiopian clubs"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.20-arm64-mac.zip",
-    "sha256": "baaa5d77bcc19b11e4f1735b67c44fdb20c266fb80fc0283569474738906b13b",
-    "size": 127176569
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.21-arm64-mac.zip",
+    "sha256": "f35b47f769e3fa6023658016036bd548262383ec119e1bde852cd3f1ff69a03e",
+    "size": 127177071
   },
   "android": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.20-build1.apk",
-    "sha256": "ac7a5fd5da45ff7968d9d4f486bec9cf9bbf0a562c83c3d14085f45d2144db4a",
-    "size": 4776703
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.21-build1.apk",
+    "sha256": "46502c45f71e634b42b1f0692a07500a29ee947c59a2614dfed145af3ba005da",
+    "size": 4777823
   }
 }
