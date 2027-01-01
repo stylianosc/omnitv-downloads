@@ -1,20 +1,19 @@
 {
-  "version": "1.5.27",
+  "version": "1.5.28",
   "published": "2027-01-01",
   "notes": [
-    "Update notices on Samsung and LG TVs",
-    "Category sidebar stays put when browsing",
+    "Trakt always available beside Simkl",
     "Bug fixes"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.27-arm64-mac.zip",
-    "sha256": "f2b382661448488d760604a9a0b611bb7810214fd08c804ad10eb7caebe38a81",
-    "size": 127273835
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.28-arm64-mac.zip",
+    "sha256": "6bd4120bd62965e117740638abf853f8fe2d1b3be5e19052e79da99079984278",
+    "size": 127274579
   },
   "android": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.27-build0.apk",
-    "sha256": "06fc0ceceb1886515dc1c2a0b7b472d87ab40685dd26a7e55a6566789266cb41",
-    "size": 4876203
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.28-build0.apk",
+    "sha256": "ed0ca432c1d351920f0e8dc7d6f8385287de95388cb78b29aacd1d72ef35f87c",
+    "size": 4876131
   },
   "tizen": {
     "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-samsung.wgt"
