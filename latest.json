@@ -1,20 +1,18 @@
 {
-  "version": "1.5.24",
+  "version": "1.5.25",
   "build": 1,
   "published": "2027-01-01",
   "notes": [
-    "Samsung TVs from 2020 and newer",
-    "League logos and more leagues in Live Sports",
-    "Bug fixes"
+    "Samsung TVs from 2018 and newer"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.24-arm64-mac.zip",
-    "sha256": "8806b3e349dfe142e7126ce2b21739df384b1fde6bc9c096cccf898521651bb0",
-    "size": 127264439
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.25-arm64-mac.zip",
+    "sha256": "52cabcf0822fa11ec2291506151bd679cb11ffa53322bca96a24a826fa06e3b4",
+    "size": 127264319
   },
   "android": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.24-build1.apk",
-    "sha256": "763e801851979662e43f8c44bf13bd91560e61e989cac627b1067b6c726638ce",
-    "size": 4869851
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.25-build1.apk",
+    "sha256": "0b76bac186262ba902a3446663507e0684ee29b14f730cc331117dcd5e6f731e",
+    "size": 4869947
   }
 }
