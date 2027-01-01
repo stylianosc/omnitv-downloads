@@ -1,18 +1,20 @@
 {
-  "version": "1.5.25",
+  "version": "1.5.26",
   "build": 1,
   "published": "2027-01-01",
   "notes": [
-    "Samsung TVs from 2018 and newer"
+    "Other sources on live channels, and catchup fixes",
+    "Drag and drop category groups and keyword chips",
+    "Samsung TV fixes and bug fixes"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.25-arm64-mac.zip",
-    "sha256": "52cabcf0822fa11ec2291506151bd679cb11ffa53322bca96a24a826fa06e3b4",
-    "size": 127264319
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.26-arm64-mac.zip",
+    "sha256": "e4e8cc4090aad3cc149017885589c95d65de43665761c288ff21d4df9e75bc02",
+    "size": 127273757
   },
   "android": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.25-build1.apk",
-    "sha256": "0b76bac186262ba902a3446663507e0684ee29b14f730cc331117dcd5e6f731e",
-    "size": 4869947
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.26-build1.apk",
+    "sha256": "8e2cde19044c8e8585fd88df23e14ac3f77803dba9cff26d72b20d4553a3be62",
+    "size": 4875579
   }
 }
