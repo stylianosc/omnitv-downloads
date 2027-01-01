@@ -1,20 +1,18 @@
 {
-  "version": "1.5.22",
+  "version": "1.5.23",
   "build": 1,
   "published": "2027-01-01",
   "notes": [
-    "Flags beside countries and leagues in Live Sports",
-    "More team crests",
-    "Bug fixes"
+    "A Changelog in Settings"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.22-arm64-mac.zip",
-    "sha256": "16f98060904ebdce325b85d20ba6416c9c5a08816064cfea8789ce7eedc8b968",
-    "size": 127177651
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.23-arm64-mac.zip",
+    "sha256": "04c0f012ab14f45c8252a4d62eb7da6c168f18906b00e88537d1903201baa011",
+    "size": 127179102
   },
   "android": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.22-build1.apk",
-    "sha256": "f48232ffabd020108a00c31880efec21324f3f5fa580eed082070adc5b492acc",
-    "size": 4778543
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.23-build1.apk",
+    "sha256": "8626f7c8612bb763b116bc02ba770abc28a4f535f2301606ebe5e8c74c47c7ee",
+    "size": 4780195
   }
 }
