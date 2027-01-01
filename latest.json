@@ -1,19 +1,18 @@
 {
-  "version": "1.5.29",
+  "version": "1.6.0",
   "published": "2027-01-01",
   "notes": [
-    "Other sources button beside Favourite and Record",
     "Bug fixes"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.29-arm64-mac.zip",
-    "sha256": "175835150b799eede1a63e66b17a2d53e6b6243b935b19ceeeeb31bc8636baed",
-    "size": 127274222
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.6.0-arm64-mac.zip",
+    "sha256": "364e39b6b8d6332860faf2e740ab3c139320ae9768538ed908e0e8edfe2c7cea",
+    "size": 127274492
   },
   "android": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.29-build0.apk",
-    "sha256": "b019e031fb01a71d13529d467b1a6b9cdb1671a357679921b29cb866f6e2d86a",
-    "size": 4876187
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.6.0-build0.apk",
+    "sha256": "7567008695669e0234dcff7f038aaf30987bf62c20102055f9e3dee91a3edf80",
+    "size": 4876467
   },
   "tizen": {
     "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-samsung.wgt"
