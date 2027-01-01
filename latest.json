@@ -1,21 +1,20 @@
 {
-  "version": "1.5.19",
+  "version": "1.5.20",
   "build": 1,
   "published": "2027-01-01",
   "notes": [
-    "TV: the remote's pointer no longer disappears when you move up from Recently Watched Channels",
-    "Series and films from Continue Watching open without waiting for the library",
-    "Android: a film goes on by itself after something covered the app for a moment",
-    "A playlist whose first load was interrupted now finishes loading by itself at the next start"
+    "Live Sports: 183 countries to choose from, and many more leagues and crests",
+    "Fixed channels of another match offered on a match",
+    "Repeats of old matches no longer listed"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.19-arm64-mac.zip",
-    "sha256": "856667bd208dad31a12b61b9ab574c0e17a71b90c7bb6bf6ced598aa936b1b4a",
-    "size": 127169982
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.20-arm64-mac.zip",
+    "sha256": "baaa5d77bcc19b11e4f1735b67c44fdb20c266fb80fc0283569474738906b13b",
+    "size": 127176569
   },
   "android": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.19-build1.apk",
-    "sha256": "f9ac9cbfc23f26d2a95e2b3ea90614e52605ec4bc2079df82bd40fda0d2fcebd",
-    "size": 4770447
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.5.20-build1.apk",
+    "sha256": "ac7a5fd5da45ff7968d9d4f486bec9cf9bbf0a562c83c3d14085f45d2144db4a",
+    "size": 4776703
   }
 }
