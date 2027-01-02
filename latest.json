@@ -1,18 +1,20 @@
 {
-  "version": "1.6.0",
-  "published": "2027-01-01",
+  "version": "1.6.1",
+  "published": "2027-01-02",
   "notes": [
+    "Merge a channel or title from several sources",
+    "Download catchup programmes",
     "Bug fixes"
   ],
   "mac": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.6.0-arm64-mac.zip",
-    "sha256": "364e39b6b8d6332860faf2e740ab3c139320ae9768538ed908e0e8edfe2c7cea",
-    "size": 127274492
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.6.1-arm64-mac.zip",
+    "sha256": "2935db8870339107f19c922c9b014b76cd674cfae9b504aa079f7367a7f9d72e",
+    "size": 127292447
   },
   "android": {
-    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.6.0-build0.apk",
-    "sha256": "7567008695669e0234dcff7f038aaf30987bf62c20102055f9e3dee91a3edf80",
-    "size": 4876467
+    "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-1.6.1-build0.apk",
+    "sha256": "6047c998f8e59125d7ee4e350858da57bd1aafdddee7e85b4ea86f4736c72579",
+    "size": 4908899
   },
   "tizen": {
     "url": "https://github.com/stylianosc/omnitv-downloads/releases/download/latest/OmniTV-samsung.wgt"
